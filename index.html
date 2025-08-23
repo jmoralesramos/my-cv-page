@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <style>
+            body{
+                font-size: 20px;
+            }
+        </style>
+        <!-- Compiled and minified CSS -->
+        <!--Import Google Icon Font-->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+        <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">      
+        <script>
+            document.addEventListener('DOMContentLoaded', function() {
+                var elems = document.querySelectorAll('.sidenav');
+                var instances = M.Sidenav.init(elems, {});
+            });
+
+            document.addEventListener('DOMContentLoaded', function() {
+                var elems = document.querySelectorAll('.modal');
+                var instances = M.Modal.init(elems, {});
+            });
+        </script>
+    </head>
+    <body>
+        <!-- Barra de navegacion -->
+        <nav>
+            <div class="nav-wrapper blue darken-2">                
+                <a href="#" data-target="mobile-demo" class="sidenav-trigger"><i class="material-icons">menu</i></a>
+                <ul class="right hide-on-med-and-down">
+                <li><a href="#">About</a></li>
+                </ul>
+            </div>
+        </nav>    
+        <ul class="sidenav" id="mobile-demo">
+            <li><a href="#">About</a></li>
+        </ul>
+        <!-- Div principal que funciona como wrapper del contenido-->
+        <div class="container">  
+            <!-- Barra con nombre --> 
+            <div class="col s12 center-align">
+                <img class="gravatar-hovercard__avatar" src="https://2.gravatar.com/avatar/90ce9bade92f84d69b341a0ffc333b8ce48c53d6351f02e0f81e4d389e79b599?s=256&amp;d=initials" width="200" height="200" alt="Andres Morales">                
+                <div class="col s12 blue-text text-darken-3">
+                    <h2 style="font-weight: bold;">Jesus Andres Morales Ramos</h2>
+                    <h4>Full-stack web developer</h4>
+                    <div>
+                        <a  href="https://www.linkedin.com/in/jesusmoralesramos/" target="_blank">jesusmoralesramos <i class="fa fa-linkedin-square" style="font-size: 24px;"></i></a>
+                    </div>                
+                </div>
+            </div>  
+            
+            <!-- Seccion About me -->
+            <div class="blue darken-2 white-text text-darken-3 col s12" style="border-radius: 3px; padding-left: 3%; padding-bottom: 1px; padding-top: 1px;">
+                <h4>About me</h4>
+            </div>  
+            <div class="col s12">
+                <div class="card horizontal">               
+                    <div class="card-stacked">                
+                        <div class="card-content flow-text">                        
+                            <p>
+                                Passionate about tackling complex challenges and optimizing processes, I’m a fullstack developer with over 10 years 
+                                of software development experience, where my enthusiasm for analyzing systems and proposing improvements shines. 
+                                I enjoy identifying bottlenecks, designing innovative solutions, and presenting clear results through tables and 
+                                graphs to drive decision-making. My proactive, resilient, and positive approach allows me to adapt quickly to dynamic teams, 
+                                always prioritizing effective communication as the key to collaborative success.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Seccion Experience -->
+            <div class="blue darken-2 white-text text-darken-3 col s12" style="border-radius: 3px; padding-left: 3%; padding-bottom: 1px; padding-top: 1px;">
+                <h4>Experience</h4>
+            </div>    
+            <ul class="collection">
+                <li class="collection-item avatar">                
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoXmsoN3_QoTOFu7UL2f3JhRA-oPONwxSDLg&s" alt="" class="circle">
+                    <span class="title"><strong>ABC CORP</strong></span>              
+                    <p class="col s12 blue-text text-darken-2">
+                        May 2020 - Present                    
+                    </p>        
+                    <a class="secondary-content btn-floating pulse modal-trigger" href="#modal-abc-corp"><i class="material-icons">description</i></a>                      
+                </li>
+
+                <li class="collection-item avatar">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDrbnD9ODXoBKq_2CQt1fqJD82M62upQkpTQ&s" class="circle" />
+                <span class="title"><strong>CHEVROLET</strong></span>
+                <p class="col s12 blue-text text-darken-2">
+                    April 2018 - May 2020                    
+                </p>   
+                <a class="secondary-content btn-floating pulse modal-trigger" href="#modal-chevrolet"><i class="material-icons">description</i></a>                     
+                </li>
+
+                <li class="collection-item avatar">
+                    <img src="https://www.bbva.com/wp-content/uploads/2019/04/Logo-BBVA.jpg" class="circle">
+                <span class="title"><strong>BBVA</strong></span>
+                <p class="col s12 blue-text text-darken-2">
+                    June 2015 - April 2018
+                </p>                    
+                <a class="secondary-content btn-floating pulse modal-trigger" href="#modal-bbva"><i class="material-icons">description</i></a>      
+                </li>                        
+            </ul>
+            <!-- Modals con descripcion detallada del trabajo realizado en cada una de las empresas -->       
+            <div id="modal-abc-corp" class="modal">
+                <div class="modal-content">
+                <h4>ABC CORP</h4>
+                <p>I work really hard on this</p>
+                </div>
+                <div class="modal-footer">
+                <a href="#!" class="modal-close waves-effect waves-green btn-flat">Close</a>
+                </div>
+            </div>    
+
+            <div id="modal-chevrolet" class="modal">
+                <div class="modal-content">
+                <h4>CHEVROLET</h4>
+                <p>I really love cars</p>
+                </div>
+                <div class="modal-footer">
+                <a href="#!" class="modal-close waves-effect waves-green btn-flat">Close</a>
+                </div>
+            </div>  
+            
+            <div id="modal-bbva" class="modal">
+                <div class="modal-content">
+                <h4>BBVA</h4>
+                <p>I spent a lot of time here and noone offers me a coffee :(</p>
+                </div>
+                <div class="modal-footer">
+                <a href="#!" class="modal-close waves-effect waves-green btn-flat">Close</a>
+                </div>
+            </div>  
+        </div>
+        <!-- Compiled and minified JavaScript -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>    
+    </body>
+</html>
